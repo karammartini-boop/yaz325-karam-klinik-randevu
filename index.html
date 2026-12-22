@@ -35,7 +35,15 @@
     </section>
 
     <div class="status" id="notice" data-tone="info" role="status" aria-live="polite" aria-atomic="true"><span class="status-symbol" aria-hidden="true">i</span><span id="notice-text">Hazır. Uygun bir saat seçerek incelemeye başlayabilirsiniz.</span></div>
-
+<section id="cancel-help" class="panel" hidden>
+<div class="panel-body">
+<h2>Randevu iptali hakkında</h2>
+<p>Yalnız kendi Bekliyor kaydınızı iptal edebilirsiniz.
+Tamamlandı kaydı iptal edilemez. İptal edilen kayıt listede kalır.
+Aynı doktor, tarih ve saatte başka iptal edilmemiş kayıt yoksa
+saat yeniden uygun olur.</p>
+</div>
+</section>
     <div class="main-grid">
       <section class="panel" aria-labelledby="slots-title">
         <div class="panel-head"><span class="section-id">B1</span><div><h2 id="slots-title">Uygun saatler</h2><p id="slots-subtitle">Seçili doktor ve tarih · FR-01 / FR-02</p></div></div>
@@ -153,6 +161,7 @@
     }
 
     function renderControls() {
+    $('cancel-help').hidden = state.role !== 'patient';
       document.querySelectorAll('[data-role]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.role === state.role)));
       $('patient-select').value = state.patientId;
       $('patient-select').disabled = state.role === 'doctor';
@@ -254,8 +263,15 @@
     function cancelAppointment(id) {
       const appointment = data.appointments.find(a => a.id === id);
       if (!appointment || !canCancel(appointment)) { notify('Yalnız Hasta rolünde, kendi Bekliyor durumundaki randevunuzu iptal edebilirsiniz.','error'); return false; }
-      if (!window.confirm(appointment.id + ' — ' + dateLabel(appointment.date) + ' saat ' + appointment.time + ' randevusu iptal edilsin mi?')) return false;
-      appointment.status = 'cancelled'; saveData(); render();
+if (!window.confirm(
+appointment.id + ' · ' +
+dateLabel(appointment.date) + ' · ' +
+'saat ' + appointment.time + '\n\n' +
+'Onaylarsanız: Kayıt silinmez, İptal edildi olur. Aynı doktor, tarih ve ' +
+'saatte başka iptal edilmemiş kayıt yoksa saat yeniden uygun olur.\n\n' +
+'Vazgeçerseniz: Kayıt Bekliyor, saat Dolu kalır. Veri değişmez.\n\n' +
+'Randevunuzu iptal etmek istiyor musunuz?'
+)) return false;      appointment.status = 'cancelled'; saveData(); render();
       notify(appointment.id + ' iptal edildi. İlgili saat yeniden uygun. İptal kaydı geçmişte görünmeye devam eder.','success'); return true;
     }
 
@@ -290,7 +306,6 @@
       if (button.dataset.action === 'complete') completeAppointment(button.dataset.id);
     });
     $('reset-data').addEventListener('click',() => {
-      if (!window.confirm('Bu prototipte yaptığınız yerel randevu değişiklikleri silinecek ve başlangıçtaki örnek kayıtlar yüklenecek. Devam edilsin mi?')) return;
       data = seedData(); Object.assign(state,{role:'patient',patientId:'ece',doctorId:'deniz',date:DATES[0],selectedTime:null});
       saveData(); render(); notify('Başlangıçtaki sentetik veriler yüklendi. Hasta rolü, Ece Yılmaz ve 12 Kasım 2030 seçili.','success');
     });
