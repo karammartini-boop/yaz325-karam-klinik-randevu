@@ -1,0 +1,6 @@
+if (!window.confirm(
+        appointment.id + ' — ' + dateLabel(appointment.date) + ' saat ' + appointment.time + '\n\n' +
+        'Tamam: Randevuyu iptal eder. İptal edilen kayıt listede kalır. Aynı doktor, tarih ve saatte başka iptal edilmemiş kayıt yoksa saat yeniden uygun olur.\n\n' +
+        'İptal: İşlemden vazgeçer; randevunuz Bekliyor durumunda kalır.\n\n' +
+        'Randevunuzu iptal etmek istiyor musunuz?'
+      )) return false;

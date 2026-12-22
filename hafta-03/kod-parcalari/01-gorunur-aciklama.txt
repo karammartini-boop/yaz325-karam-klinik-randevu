@@ -1,0 +1,6 @@
+<section class="panel" aria-labelledby="cancel-help-title" style="margin-bottom:20px">
+      <div class="panel-body">
+        <h2 id="cancel-help-title" style="font-size:18px;margin-bottom:8px">Randevu iptali hakkında</h2>
+        <p>Hasta rolünde yalnız kendi <strong>Bekliyor</strong> durumundaki randevunuzu iptal edebilirsiniz. <strong>Tamamlandı</strong> durumundaki randevular iptal edilemez. İptal edilen kayıt listede kalır. Aynı doktor, tarih ve saatte başka iptal edilmemiş kayıt yoksa saat yeniden uygun olur.</p>
+      </div>
+    </section>
