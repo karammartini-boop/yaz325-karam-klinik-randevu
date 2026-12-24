@@ -85,6 +85,12 @@
       : state.selectedTime
         ? PATIENTS[state.patientId] + ' · ' + DOCTORS[state.doctorId] + ' · ' + dateLabel(state.date) + ', ' + state.selectedTime
         : 'Randevu oluşturmak için uygun bir saate tıklayın.';
+    const summary = document.getElementById('booking-summary');
+    const confirmButton = document.getElementById('book-appointment');
+    if (!confirmButton.disabled && state.selectedTime) {
+      const hint = state.role === 'reception' ? ' Hasta adını kontrol edin.' : '';
+      summary.textContent += hint + ' Henüz kayıt oluşmadı. Kaydetmek için “Randevuyu onayla” düğmesine basın.';
+    }
   }
 
   function renderAppointments() {
