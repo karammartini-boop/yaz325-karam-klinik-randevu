@@ -1,6 +1,7 @@
 # H8 Test ve Kanit Ozeti
 
-- **H5:** 8/8 smoke test gecti (hafta05/kanitlar/h5-smoke-output.txt)
-- **H6:** 18/18 test gecti ve CI onaylandi (hafta06/kanitlar/h6-test-output.txt)
-- **H7:** Resepsiyon hasta adi kontrolu eklendi, 18/18 gecti (hafta07/kanitlar/h7-test-output.txt)
-- **H8:** Tum testler yeniden dogrulandi (hafta08/kanitlar/h8-test-output.txt)
+- **H5:** `8/8` smoke testi gecti (`tests/h5-smoke.test.cjs`)
+- **H6:** Node testleri toplam `32/32` gecti (`tests/h6-decision.test.cjs`, `tests/h6-regression.test.cjs`) ve GitHub Actions CI yesil (`2/2`)
+- **H7:** Resepsiyon hasta adi kontrolu ve secim temizleme tarayici testleriyle dogrulandi (`H7-B01`, `H7-B03`)
+- **H8:** Tekrarlanabilir ZIP (`IDENTICAL: True`), `check_candidate.py` (`3/3` kontrol gecti) ve ayiklanan paketten Playwright testi (`8/8`)
+- **Surum Adayi ZIP SHA-256:** `26ec5dd3436ce31bacb6063e6215367acb95039f4acb21ebf8118040291416e4`
