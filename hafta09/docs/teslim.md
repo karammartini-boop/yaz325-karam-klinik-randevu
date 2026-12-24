@@ -15,7 +15,7 @@
 | Asama | Durum | Not |
 | --- | --- | --- |
 | H1-H4 | Mevcut | `docs/`, `diagrams/`, `issues/`, `hafta-03/`, `hafta04/` |
-| H5-H7 | Dogrulandi | Moduler yapi, `32/32` Node testi, Playwright smoke (`8/8`) |
+| H5-H7 | Dogrulandi | Moduler yapi, `32/32` Node testi, Playwright smoke (`13/13`) |
 | H8 | Dogrulandi | Ozdes ZIP (`IDENTICAL: True`), bozuk paket reddi, ayiklanan paketten test |
 | H9 (`karam-panel`) | Bekliyor | Ayri Gitflow panel deneyi henuz eklenmedi |
 | NFR-01/02/03 & Dis Inceleme | Olculmedi / Bekliyor | Gercek olcum ve bagimsiz inceleme bekleniyor |
