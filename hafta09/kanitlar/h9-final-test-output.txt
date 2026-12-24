@@ -1,0 +1,30 @@
+
+> yaz325-karam-klinik-randevu@0.6.0 test
+> node --test tests/h5-smoke.test.cjs tests/h6-regression.test.cjs
+
+[32m✔ S01: seedData gecerli sema ve 7 sentetik kayit uretir [90m(4.7812ms)[39m[39m
+[32m✔ S02: bozuk veya erisilemeyen depo baslangic verisine guvenli doner [90m(2.3576ms)[39m[39m
+[32m✔ S03: hasta uygun saatte randevu olusturur ve depoya kaydeder [90m(1.8666ms)[39m[39m
+[32m✔ S04: BR-01 dolu saati engeller ve doktor rolu randevu olusturamaz [90m(0.5995ms)[39m[39m
+[32m✔ S05: hasta kendi Bekliyor kaydini iptal eder ve saat yeniden acilir [90m(0.9315ms)[39m[39m
+[32m✔ S06: doktor Bekliyor kaydini tamamlar ve saat kapali kalir [90m(2.0781ms)[39m[39m
+[32m✔ S07: gorunurluk ve gunluk toplamlar rollere gore dogru hesaplanir [90m(60.3063ms)[39m[39m
+[32m✔ S08: index.html 4 modulu yukler ve UI dogrudan depoya baglanmaz [90m(3.0889ms)[39m[39m
+[32m✔ T01: rol yetki matrisi [90m(3.6402ms)[39m[39m
+[32m✔ T02: BR-01 farkli doktor ve tarih izni ile dolu slot engeli [90m(1.8099ms)[39m[39m
+[32m✔ T03: validateData sema, mukerrer ID ve BR-01 ihlalini reddeder [90m(1.3542ms)[39m[39m
+[32m✔ T04: resepsiyon olusturur ama iptal ve tamamlama yapamaz [90m(1.0849ms)[39m[39m
+[32m✔ T05: doktor yalniz kendi secili tarihindeki Bekliyor kaydini tamamlar [90m(3.0795ms)[39m[39m
+[32m✔ T06: iptal sinir durumlari ve gecersiz ID [90m(0.6006ms)[39m[39m
+[32m✔ T07: regresyon H3 iptal acikligi onay metni ve panel [90m(5.5047ms)[39m[39m
+[32m✔ T08: tarih ve doktor bazli ozet ve siralama [90m(3.7631ms)[39m[39m
+[32m✔ T09: 1000 kayit siniri, yazma hatasi ve sifirlama [90m(11.1368ms)[39m[39m
+[32m✔ T10: is kurallari giris verisini degistirmez [90m(1.0566ms)[39m[39m
+[34mℹ tests 18[39m
+[34mℹ suites 0[39m
+[34mℹ pass 18[39m
+[34mℹ fail 0[39m
+[34mℹ cancelled 0[39m
+[34mℹ skipped 0[39m
+[34mℹ todo 0[39m
+[34mℹ duration_ms 426.9105[39m
