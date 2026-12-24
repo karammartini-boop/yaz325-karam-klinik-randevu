@@ -1,0 +1,41 @@
+The bundle contains these 8 refs:
+9f3bdd9af24ed4cd9f8b7899adc5153f368f5e02 refs/heads/develop
+2c6f6f8cd2c8974bd6cdca9e8b23fcb08978bb3c refs/heads/feature/hasta-bilgi
+b7847e4bdea6af8caa142af346a27c43261342cf refs/heads/feature/personel-bilgi
+e8eaff7cafb317780e77d530db15193b671bf4d1 refs/heads/hotfix/0.9.1
+7ef825534c7625d667faad03d4e96d490b8c8dc1 refs/heads/main
+c9f39ebbb78855b8ea77360fda6015c9723f38bb refs/tags/v0.9.0
+d075d630e321ca04786cd10ebc9dac4d2c98ee3f refs/tags/v0.9.1
+7ef825534c7625d667faad03d4e96d490b8c8dc1 HEAD
+The bundle records a complete history.
+The bundle uses this hash algorithm: sha1
+C:/Users/Karam/OneDrive/Masaüstü/karam-h9.bundle is okay
+
+TAGS:
+v0.9.0
+v0.9.1
+
+GRAPH:
+*   9f3bdd9 (origin/develop) merge: backport hotfix 0.9.1
+|\  
+| | *   7ef8255 (HEAD -> main, tag: v0.9.1, origin/main, origin/HEAD) merge: hotfix 0.9.1
+| | |\  
+| | |/  
+| |/|   
+| * | e8eaff7 (origin/hotfix/0.9.1) fix: hotfix 0.9.1
+| |/  
+| *   e40076c (tag: v0.9.0) release: v0.9.0
+| |\  
+| |/  
+|/|   
+* |   5afd1be chore: resolve hasta/personel conflict
+|\ \  
+| * | b7847e4 (origin/feature/personel-bilgi) feat: personel bilgi
+| |/  
+* |   d7ea1d1 merge: hasta-bilgi
+|\ \  
+| |/  
+|/|   
+| * 2c6f6f8 (origin/feature/hasta-bilgi) feat: hasta bilgi
+|/  
+* 06828f9 chore: init panel

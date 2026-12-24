@@ -1,0 +1,12 @@
+diff --cc panel.txt
+index 07a6feb,c3b1745..0000000
+--- a/panel.txt
++++ b/panel.txt
+@@@ -1,3 -1,3 +1,7 @@@
+  Klinik Panel
+++<<<<<<< HEAD
+ +bilgi=hasta
+++=======
++ bilgi=personel
+++>>>>>>> feature/personel-bilgi
+  surum=0.8.0

@@ -17,5 +17,5 @@
 | H1-H4 | Mevcut | `docs/`, `diagrams/`, `issues/`, `hafta-03/`, `hafta04/` |
 | H5-H7 | Dogrulandi | Moduler yapi, `32/32` Node testi, Playwright smoke (`15/15`) |
 | H8 | Dogrulandi | Ozdes ZIP (`IDENTICAL: True`), bozuk paket reddi, ayiklanan paketten test |
-| H9 (`karam-panel`) | Bekliyor | Ayri Gitflow panel deneyi henuz eklenmedi |
+| H9 (`karam-panel`) | Tamamlandi | `karam-cakisma.diff`, `v0.9.0`/`v0.9.1`, `hotfix/0.9.1`, bundle SHA-256: `f806b2310ad2ef196ebf5a5d1327f904b880f157b67887ae132faff770a77262` (kanit: `hafta09/kanitlar/karam-h9-verify.txt`) |
 | NFR-01/02/03 & Dis Inceleme | Olculmedi / Bekliyor | Gercek olcum ve bagimsiz inceleme bekleniyor |
