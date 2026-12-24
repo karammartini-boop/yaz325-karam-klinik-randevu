@@ -4,8 +4,9 @@
   "private": true,
   "description": "YAZ325 Klinik Randevu otomatik test paketi",
   "scripts": {
-    "test": "node --test tests/h5-smoke.test.cjs tests/h6-regression.test.cjs",
+    "test": "node --test tests/*.test.cjs",
     "test:h5": "node --test tests/h5-smoke.test.cjs",
-    "test:h6": "node --test tests/h6-regression.test.cjs"
+    "test:h6": "node --test tests/h6-decision.test.cjs tests/h6-regression.test.cjs",
+    "test:browser": "python tests/browser_smoke.py --app-dir . --evidence-dir kanitlar/h6-browser"
   }
 }

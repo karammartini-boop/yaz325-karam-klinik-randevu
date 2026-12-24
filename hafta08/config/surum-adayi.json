@@ -1,5 +1,15 @@
 {
   "version": "0.3.0-rc.1",
-  "repository": "karammartini-boop/yaz325-karam-klinik-randevu",
-  "tests": 32
+  "purpose": "YAZ325 H8 surum adayi paketi",
+  "releaseStatus": "release-candidate",
+  "sourceCommit": "1362ad69adb8a21f1acb9b89f49f1b6c2a7cd6b4",
+  "sourceFiles": {
+    "index.html": "607cbc132b4f358ec983acd04a0cc89f473a4ac4ce531423d47555c3d74d4cb5",
+    "src/demo-data.js": "c2fb3f9c8d97682af199ca58a788bf2c581d97a71b5552ba8eb1e651edc7245b",
+    "src/repository.js": "8bc3665724a7cc58290f468dc9a0b1a8906c5c7ab6b0e8bff1e2b2b3a825b98f",
+    "src/rules.js": "5a2d5d05f514c8a8c8c71f09d2efeca361d20f5af5d25463af445508745a5090",
+    "src/ui.js": "16a293faa1c7d5da8891ecfd371cc3cbca5bd65af6eaa5c06e919a535ed9e6a7",
+    "LICENSE": "a707c23f3a1f49fce87ce3093fc80d4f8f466b795c893eb5eda043052a32cba6"
+  },
+  "packageReadmeSha256": "96a62541398ddbeb85c58fe479ff96e30177850d4fd461ea5b999cb2ffbac8ce"
 }

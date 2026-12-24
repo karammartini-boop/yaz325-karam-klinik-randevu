@@ -1,10 +1,12 @@
-name: Klinik Randevu CI
+name: Karam klinik testleri
 
 on:
-  push:
-    branches: [main, "feat/**"]
   pull_request:
-    branches: [main]
+  push:
+    branches: [main, feat/h6-h8-polish]
+
+permissions:
+  contents: read
 
 jobs:
   test:
@@ -12,11 +14,22 @@ jobs:
     steps:
       - name: Depoyu al
         uses: actions/checkout@v4
+
       - name: Node.js kur
         uses: actions/setup-node@v4
         with:
           node-version: "24"
+
       - name: Surum bilgisi
         run: node --version
-      - name: Tum testleri calistir
+
+      - name: Tum Node testlerini calistir
         run: npm test
+
+      - name: Playwright ve Chromium kur
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Tarayici smoke testini calistir
+        run: python tests/browser_smoke.py --app-dir . --evidence-dir kanitlar/ci
