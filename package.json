@@ -1,0 +1,11 @@
+{
+  "name": "yaz325-karam-klinik-randevu",
+  "version": "0.6.0",
+  "private": true,
+  "description": "YAZ325 Klinik Randevu otomatik test paketi",
+  "scripts": {
+    "test": "node --test tests/h5-smoke.test.cjs tests/h6-regression.test.cjs",
+    "test:h5": "node --test tests/h5-smoke.test.cjs",
+    "test:h6": "node --test tests/h6-regression.test.cjs"
+  }
+}
